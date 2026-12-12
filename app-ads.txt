@@ -2512,9 +2512,11 @@ yahoo.com, 59674, RESELLER, e1a5b5b6e3255540
 yahoo.com, 59966, RESELLER, e1a5b5b6e3255540
 yahoo.com, 60013, RESELLER, e1a5b5b6e3255540
 yandex.com, 106146635, DIRECT
+yandex.com, 337579325, DIRECT
 yandex.com, 63904735, RESELLER
 yandex.com, 97539269, RESELLER
 yango-ads.com, 106146635, DIRECT
+yango-ads.com, 337579325, DIRECT
 yazle.com, 142949df56ea8ae0be8b5306971900a433988, RESELLER
 yeahmobi.com, 104752, RESELLER
 yeahmobi.com, 113772, RESELLER
