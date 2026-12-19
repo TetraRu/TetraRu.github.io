@@ -1,0 +1,48 @@
+* { box-sizing: border-box }
+body {
+  margin: 0 auto;
+  padding: 0 clamp(18px, 5vw, 48px);
+  max-width: 880px;
+  color: #1b3325;
+  background: #f7faf4;
+  font: 1.08rem/1.65 system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+header, footer, .actions, nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .75rem 1.25rem;
+}
+header, footer { padding: 1.5rem 0; font-size: .96rem }
+header { border-bottom: 1px solid #c9d8c8; justify-content: space-between }
+footer { margin-top: 3rem; padding-bottom: 3rem; border-top: 1px solid #c9d8c8 }
+main { margin-top: clamp(2rem, 6vw, 4rem) }
+.home { margin: clamp(4rem, 14vh, 10rem) 0 }
+a { color: #12623c; text-underline-offset: .2em; text-decoration-thickness: 1px }
+a:hover { text-decoration-thickness: 2px }
+a:focus-visible { outline: 3px solid #98610c; outline-offset: 4px }
+.brand { display: inline-flex; gap: .56rem; align-items: center; font-size: 1.55rem; font-weight: 720; letter-spacing: -.04em; text-decoration: none }
+h1, h2 { line-height: 1.13; text-wrap: balance; letter-spacing: -.035em }
+h1 { margin: .4em 0; font-size: clamp(1.48rem, 5.85vw, 3.05rem); hyphens: auto }
+.home h1 { font-size: clamp(2.1rem, 8.3vw, 4.65rem) }
+h2 { font-size: clamp(1.35rem, 4vw, 1.85rem); margin: 0 0 .65em }
+p { margin: .65em 0 }
+.label { color: #436747; font-weight: 650; font-size: .92rem }
+.lead { font-size: clamp(1.12rem, 3.2vw, 1.29rem); max-width: 55ch; color: #384e40 }
+.actions, nav { margin-top: 2rem }
+nav { font-size: 1rem; gap: .5rem 1rem }
+section { margin-top: 2rem; padding-top: 2rem; border-top: 1px solid #c9d8c8; scroll-margin-top: 1rem }
+#delete { background: #e6f1df; border: 0; border-radius: 20px; padding: clamp(1rem, 4vw, 2rem) }
+.button { display: inline-block; padding: .8rem 1.25rem; border-radius: 12px; background: #145335; color: white; font-weight: 620; text-decoration: none; line-height: 1.45 }
+.button:hover { background: #0c3924 }
+.secondary { background: #d7edc1; color: #123620 }
+.secondary:hover { background: #c6e7ab }
+@media print {
+  body { font: 11pt/1.45 sans-serif; color: black; background: white; padding: 0 }
+  header, footer, nav { display: none }
+  main, section, #delete { margin-top: 1rem; padding: 0; border: none; background: white }
+  h2 { break-after: avoid }
+  .button { color: black; background: none; padding: 0 }
+  .button::after { content: " (" attr(href) ")" }
+}
